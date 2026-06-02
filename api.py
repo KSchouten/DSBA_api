@@ -128,3 +128,7 @@ def predict():
     y_pred = trained_model.predict(df_features)
 
     return {"target": y_pred.tolist()[0], "datetime": next_hour.strftime('%Y-%m-%d %H:%M:%S')}
+
+@app.route('/')
+def home():
+    return 'Welcome to the API!'
