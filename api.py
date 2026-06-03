@@ -131,4 +131,4 @@ def predict():
 
 @app.route('/')
 def home():
-    return 'Welcome to the API!'
+    return 'Welcome to the API! Go to /retrain to retrain the model and /predict to make a prediction.'
